@@ -1,0 +1,64 @@
+[Server] Stock data loaded.
+[Server] Listening on port 12345 (select-based)
+[Server] New connection. fd = 5
+[Server] New connection. fd = 6
+[Server] Received from fd 5: buy 9 5
+[Server] Received from fd 6: sell 8 1
+[Server] New connection. fd = 7
+[Server] Received from fd 7: show
+[Server] New connection. fd = 8
+[Server] New connection. fd = 9
+[Server] Received from fd 8: buy 6 10
+[Server] Received from fd 9: sell 5 6
+[Server] Received from fd 7: sell 7 9
+[Server] Received from fd 9: buy 5 2
+[Server] Received from fd 5: show
+[Server] Received from fd 6: sell 9 6
+[Server] Received from fd 8: sell 2 10
+[Server] Received from fd 6: sell 2 3
+[Server] Received from fd 7: buy 8 7
+[Server] Received from fd 9: sell 2 8
+[Server] Received from fd 5: show
+[Server] Received from fd 8: sell 1 5
+[Server] Received from fd 6: buy 6 10
+[Server] Received from fd 7: buy 9 7
+[Server] Received from fd 8: buy 9 3
+[Server] Received from fd 9: buy 9 1
+[Server] Received from fd 5: sell 9 1
+[Server] Received from fd 6: sell 9 6
+[Server] Received from fd 5: show
+[Server] Received from fd 7: show
+[Server] Received from fd 8: show
+[Server] Received from fd 9: sell 8 7
+[Server] Received from fd 6: buy 3 9
+[Server] Received from fd 5: buy 6 2
+[Server] Received from fd 7: buy 8 1
+[Server] Received from fd 9: show
+[Server] Received from fd 8: buy 10 2
+[Server] Received from fd 6: sell 8 5
+[Server] Received from fd 7: sell 6 10
+[Server] Received from fd 5: show
+[Server] Received from fd 8: show
+[Server] Received from fd 9: show
+[Server] Received from fd 5: buy 9 7
+[Server] Received from fd 7: sell 10 10
+[Server] Received from fd 9: buy 3 4
+[Server] Received from fd 6: sell 8 6
+[Server] Received from fd 8: show
+[Server] Received from fd 6: buy 4 8
+[Server] Received from fd 7: buy 8 10
+[Server] Received from fd 8: buy 2 1
+[Server] Received from fd 5: sell 10 7
+[Server] Received from fd 9: show
+[Server] Received from fd 6: buy 7 10
+[Server] Received from fd 8: sell 9 6
+[Server] Received from fd 9: show
+[Server] Received from fd 7: sell 7 10
+[Server] Received from fd 5: show
+[Server] Client fd 5 disconnected.
+[Server] Client fd 8 disconnected.
+[Server] Client fd 9 disconnected.
+[Server] Client fd 6 disconnected.
+[Server] Client fd 7 disconnected.
+[Server] Stock data saved.
+[Server] Shutdown complete.
